@@ -205,7 +205,7 @@ Deleted comments remain stored for synchronization purposes but are excluded fro
 - [x] Audit logging synced to server
 - [x] Add sync button and automatic sync
 - [x] Automatic sync attempt both (online and offline)
-- [ ] Submit rendered README.md and zipped .git files
+- [x] Submit rendered README.md and zipped .git files
 
 ### Week 5 Progress
 
